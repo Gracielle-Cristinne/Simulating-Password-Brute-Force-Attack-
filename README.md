@@ -13,7 +13,6 @@ Projeto prático de cibersegurança utilizando Kali Linux, Medusa e ambientes vu
 | Enum4linux | Enumeração de informações relacionadas ao SMB |
 | SMBClient | Interação com serviços SMB |
 | DVWA | Aplicação web vulnerável para fins educacionais |
-| Firefox | Análise de requisições HTTP |
 
 # 1. Configuração do laboratório
 
