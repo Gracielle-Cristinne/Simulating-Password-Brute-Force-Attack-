@@ -4,7 +4,7 @@
 **Objetivo:** Identificar se o serviço FTP está ativo na máquina vulnerável Metasploitable 2.
 **Comando utilizado:**
 ```bash
-nmap -sV -p 21,22,80,445,139 IP_ALVO
+nmap -sV -p 21,22,80,445,139 ip_metasploitable
 ```
 **Parâmetros:**
 - `-sV`: identifica versões dos serviços.
@@ -23,7 +23,7 @@ echo -e '123456\npassword\nqwerty\nmsfadmin' > pass.txt
 
 ## 3.3. Simulação de autenticação com Medusa
 ```bash
-medusa -h ip_alvo -U users.txt -P pass.txt -M ftp -t 6
+medusa -h ip_metasploitable -U users.txt -P pass.txt -M ftp -t 6
 ```
 **Parâmetros estudados:**
 - `-h`: identifica o host de destino.
@@ -33,5 +33,5 @@ medusa -h ip_alvo -U users.txt -P pass.txt -M ftp -t 6
 ## 3.4. Validação do acesso
 Após os testes, foi realizada a verificação manual da autenticação no serviço FTP, utilizando as credenciais de laboratório identificadas.
 ```bash
-ftp ip_alvo
+ftp ip_metasploitable
 ```
